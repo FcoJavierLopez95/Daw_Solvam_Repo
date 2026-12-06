@@ -1,4 +1,4 @@
-package Asignaturas.Programacion._002_Java.POO.Ejer01;
+package Asignaturas.Programacion._003_Java_POO.Ejer01;
 
 // Clase
 public class Point {

@@ -1,4 +1,4 @@
-package Asignaturas.Programacion._002_Java.POO.Ejer02;
+package Asignaturas.Programacion._003_Java_POO.Ejer02;
 
 public class Persona{
 

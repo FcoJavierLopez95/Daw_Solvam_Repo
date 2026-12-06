@@ -1,4 +1,4 @@
-package Asignaturas.Programacion._002_Java.POO.Ejer03;
+package Asignaturas.Programacion._003_Java_POO.Ejer03;
 
 public class Rectangulo {
 

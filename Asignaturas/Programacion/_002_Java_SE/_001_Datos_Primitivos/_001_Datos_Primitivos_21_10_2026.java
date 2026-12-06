@@ -1,4 +1,4 @@
-package Asignaturas.Programacion._002_Java._001_Datos_Primitivos;
+package Asignaturas.Programacion._002_Java_SE._001_Datos_Primitivos;
 
 public class _001_Datos_Primitivos_21_10_2026 {
     public static void main(String[] args) {
